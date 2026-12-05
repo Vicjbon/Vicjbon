@@ -2,7 +2,7 @@
 ## Olá! Tudo certo? Eu sou o Victor! 👋📊
 
 - 📈 Foco na solução de problemas e extração de informações por meio dos dados!
-- 📊 Modelgaem computacional.
+- 📊 Modelagem computacional.
 - 📗🔍 Aprimorando e aperfeiçoando a cada dia em Análise e Ciência de dados.
 - 😄 Pronomes: ele/dele
 
